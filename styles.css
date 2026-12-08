@@ -70,3 +70,15 @@ h3 { font-size: 1.08rem; margin: 0 0 9px; }
   .teaching-grid { grid-template-columns: 1fr; gap: 18px; }
   .section { padding-top: 60px; padding-bottom: 60px; }
 }
+
+/* Profile photograph and expanded academic sections */
+.profile-photo{display:block;width:100%;max-width:290px;height:340px;object-fit:cover;object-position:center 20%;margin:0 auto 18px;border-radius:4px;background:#eef1f5}
+.profile-card{max-width:310px;justify-self:center;width:100%}
+.cv-link{display:inline-block;margin-top:16px;color:var(--blue);font-weight:600;text-decoration:none}
+.detail-list{border-top:1px solid var(--line)}
+.detail-item{padding:18px 0;border-bottom:1px solid var(--line)}
+.detail-item p{margin:5px 0 0}
+.detail-meta{font-size:.88rem;color:var(--muted)}
+.tag-list{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}
+.tag{border:1px solid var(--line);border-radius:4px;padding:5px 10px;color:var(--muted);font-size:.85rem;background:white}
+@media(max-width:760px){.profile-photo{max-width:190px;height:220px}}

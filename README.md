@@ -1,26 +1,21 @@
 # Raihan Sobhan | Academic Website
 
-A minimalist, responsive academic profile website prepared for GitHub Pages.
+Website for GitHub Pages.
 
-## Publish on GitHub Pages
+## Files
+- `index.html` — website content
+- `styles.css` — design
+- `script.js` — navigation
+- `profile.webp` — profile photograph
+- `cv.pdf` — current academic CV
 
-1. Sign in to GitHub.
-2. Create a **public** repository named exactly `raihan-sobhan-fahim.github.io`.
-3. Upload `index.html`, `styles.css`, and `script.js` to the repository root.
-4. Open **Settings → Pages**.
-5. Under **Build and deployment**, choose **Deploy from a branch**.
-6. Select branch `main` and folder `/ (root)`, then save.
-7. Wait a few minutes and visit: https://raihan-sobhan-fahim.github.io
+## Publish updates
+Upload these files to the root of the GitHub repository:
+https://github.com/raihan-sobhan-fahim/raihan-sobhan-fahim.github.io
 
-## Before publishing: personalise these items
+Replace the existing files and commit the changes to `main`. GitHub Pages will redeploy the site at:
+https://raihan-sobhan-fahim.github.io
 
-- Replace the `RS` portrait placeholder with a professional photograph.
-- Replace `YOUR-UNIVERSITY-EMAIL` with the email address you want to publish.
-- Replace the `#` social profile links with your verified Google Scholar, ORCID, LinkedIn and ResearchGate URLs. Remove any profiles you do not use.
-- Verify publication titles, co-authors, years, journal details, DOI links and current manuscript statuses.
-- Review all biography and award descriptions for accuracy.
-- Add a downloadable CV if desired. Upload the PDF to this repository and link to it from the page.
-
-## Updating the site
-
-Edit the relevant file in the GitHub repository. Changes to the main branch are automatically published by GitHub Pages.
+Google Scholar: https://scholar.google.com/citations?user=z09bWT8AAAAJ&hl=en&authuser=1
+ORCID: https://orcid.org/0000-0003-2015-8035
+LinkedIn: https://www.linkedin.com/in/raihan-sobhan-001
