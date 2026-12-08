@@ -82,3 +82,37 @@ h3 { font-size: 1.08rem; margin: 0 0 9px; }
 .tag-list{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}
 .tag{border:1px solid var(--line);border-radius:4px;padding:5px 10px;color:var(--muted);font-size:.85rem;background:white}
 @media(max-width:760px){.profile-photo{max-width:190px;height:220px}}
+
+
+/* Layout correction: constrain the portrait and prevent horizontal overflow */
+html, body { max-width: 100%; overflow-x: hidden; }
+.hero {
+  grid-template-columns: minmax(0, 1fr) minmax(220px, 310px) !important;
+  gap: clamp(28px, 5vw, 70px);
+}
+.hero-copy, .profile-card { min-width: 0; }
+.profile-card {
+  width: 100% !important;
+  max-width: 310px !important;
+  justify-self: center;
+  overflow: hidden;
+}
+.profile-photo {
+  display: block !important;
+  width: 260px !important;
+  max-width: 100% !important;
+  height: 310px !important;
+  max-height: 310px !important;
+  object-fit: cover !important;
+  object-position: center 18% !important;
+  margin: 0 auto 18px !important;
+}
+@media (max-width: 760px) {
+  .hero { grid-template-columns: minmax(0, 1fr) !important; }
+  .profile-card { grid-row: 1; }
+  .profile-photo {
+    width: 190px !important;
+    height: 220px !important;
+    max-height: 220px !important;
+  }
+}
